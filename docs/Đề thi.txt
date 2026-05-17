@@ -1,0 +1,17 @@
+Viết 1 chương trình java có giao diện, có kết nối CSDL thực hiện các yêu cầu sau:
+- Nhập các nick codefore, hoặc vjudge vào hệ thống.
+- Crawl code của các nick có trong hệ thống 1 cách định 
+kỳ (Ví dụ 1 ngày 1 lần, crawl code mới)
+- Sử dụng AI (Cho phép dùng thư viện, hoặc API có sẵn) 
+để phân tích các code đã crawl đã sử dụng CTDL hay thuật
+toán gì, có sử dụng AI để code hay không.
+- Đánh giá các nick xem khả năng CTDL/Thuật toán/Mức độ 
+sử dụng AI như thế nào.
+- Cần có Hướng dẫn cài đặt và Hướng dẫn sử dụng một cách 
+chi tiết.
+- Báo cáo kết quả đánh giá một số nick trong quá trình
+thử nghiệm chương trình.
+Làm theo nhóm: tối đa 4 người / 1 nhóm (có thể 1 hoặc 2
+hoặc 3. Không được 5 trở lên). Cần có bảng phân công 
+công việc rõ ràng.
+Deadline: 12/05/2026. Sẽ gửi link nộp bài sau.

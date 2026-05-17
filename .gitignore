@@ -1,0 +1,40 @@
+# Build
+bin/
+build/
+out/
+target/
+
+# IDE (Eclipse / VSCode)
+.settings/
+.classpath
+.project
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+config.properties
+application.properties
+
+# Database / private config
+*db*
+*database*
+*secret*
+*key*
+
+# JSON data (nếu chứa dữ liệu crawl)
+*.json
+
+# Compiled files
+*.class
+*.jar
+
+./tests
+./drivers
